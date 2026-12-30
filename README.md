@@ -1,38 +1,32 @@
-# Boost X Daily — 30 December 2026 Round
+# Boost X Daily — Ronde 30 Desember 2026
 
-[![make.fun · boost-x-daily-20261230-2000](https://make.fun/badge/boost-x-daily-20261230-2000.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000)
-[![rank](https://make.fun/badge/boost-x-daily-20261230-2000/gemarizkyu/boost-x-daily-20261230-2000-entry/rank.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000/leaderboard)
-[![reward](https://make.fun/badge/boost-x-daily-20261230-2000/gemarizkyu/boost-x-daily-20261230-2000-entry/reward.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000)
+[![make.fun competition](https://make.fun/badge/boost-x-daily-20261230-2000.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000)
+[![make.fun rank](https://make.fun/badge/boost-x-daily-20261230-2000/gemarizkyu/boost-x-daily-20261230-2000-entry/rank.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000/leaderboard)
+[![make.fun reward](https://make.fun/badge/boost-x-daily-20261230-2000/gemarizkyu/boost-x-daily-20261230-2000-entry/reward.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000/leaderboard)
 
-Entry for the make.fun Boost X daily bounty (30 December 2026, 20:00 round).
-It collects four quote posts published from the @Breecilla account on X,
-each one quoting a target post for this round and carrying the play code
-`makefun-pear-sweater-banister`.
+Entry ini mengumpulkan empat quote post dari akun @Breecilla untuk ronde
+Boost X Daily tanggal 30 Desember 2026, dengan play code
+`makefun-pear-sweater-banister` tercantum di setiap post.
 
-The four live quote URLs are listed in `POSTS.json` in this repository,
-in the order they were posted. Keep those posts public while the round
-is being scored.
+## Isi entry
 
-## Validator
+Keempat URL quote post disimpan di `POSTS.json` dalam format daftar
+`posts`. Post-post tersebut dijaga tetap publik selama masa scoring
+supaya bisa diverifikasi oleh penilai.
 
-`main.ts` is a small Node.js validator using only the standard library.
-It reads `POSTS.json` from `MAKEFUN_BOT_DIR` (or the current directory),
-checks that `posts` holds between one and four unique
-`https://x.com/<account>/status/<digits>` URLs that all belong to the
-same account, then writes the same `POSTS.json` into
-`MAKEFUN_OUTPUT_DIR` (or the current directory) and logs how many
-posts were written.
+## Menjalankan validator
 
-Run it with:
-
-```sh
-node main.ts
-```
-
-or, to choose the output folder explicitly:
+Validator `main.ts` hanya memakai standard library Node.js. Ia membaca
+`POSTS.json` dari folder `MAKEFUN_BOT_DIR` (atau folder saat ini bila
+variabel itu tidak diset), memeriksa bahwa isinya 1–4 URL status X yang
+unik dari akun yang sama, lalu menulis manifest yang sama ke folder
+`MAKEFUN_OUTPUT_DIR` (atau folder saat ini).
 
 ```sh
 MAKEFUN_OUTPUT_DIR=/tmp/boost-x-out node main.ts
 ```
+
+Perintah di atas mencetak jumlah post yang lolos validasi dan keluar
+dengan kode 0 bila semua pemeriksaan berhasil.
 
 <sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
